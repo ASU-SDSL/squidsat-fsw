@@ -70,8 +70,8 @@ void read_temp_job_recurring(void *args){
     }    
     else {
         log_infof("Temperature exceeding critical levels, shutting down and sleeping for 10 seconds. Onboard temp: %f", temp);
-        watchdog_reboot(0,0,0);
-        sleep_ms(10000);
+        // watchdog_reboot(0,0,0);
+        // sleep_ms(10000);
     }
 
 };
