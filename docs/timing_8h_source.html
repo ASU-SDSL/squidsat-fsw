@@ -126,15 +126,23 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('timing_8h_sour
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;pico/util/datetime.h&quot;</span></div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>uint8_t <a class="code hl_function" href="timing_8h.html#a80b59cf126922e1644b361dace949e69">timing_init</a>();</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>uint8_t <a class="code hl_function" href="timing_8h.html#af5b3fe24b6c1883be4c383a9758cad8c">timing_sync</a>();</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>time_t <a class="code hl_function" href="timing_8h.html#a954751cabff73dca7a92975c5ec01b72">timing_now_epoch</a>();</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">struct </span>tm <a class="code hl_function" href="timing_8h.html#a2e70520e8cce4564631041902a79f92e">timing_now_tm</a>();</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keywordtype">void</span> <a class="code hl_function" href="timing_8h.html#a083714469f1edbd28932ef6cf0708c17">timing_test</a>();</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="timing_8h.html#a16dafdcc782732d09f112f229f94ecbc">    8</a></span><span class="preprocessor">#define ms_to_ticks(ms) (pdMS_TO_TICKS((ms)))</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="timing_8h.html#aad0559884f93436af9ebb78eec0aacb6">    9</a></span><span class="preprocessor">#define seconds_to_ticks(seconds) (pdMS_TO_TICKS((seconds) * (1000)))</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="timing_8h.html#a706620e3437eca85ecdf8dcf1c4c6deb">   10</a></span><span class="preprocessor">#define minutes_to_ticks(minutes) (pdMS_TO_TICKS((minutes) * (60000)))</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="timing_8h.html#a6d2b417d70d358eba5f8125e9852a419">   11</a></span><span class="preprocessor">#define hours_to_ticks(hours) (pdMS_TO_TICKS((hours) * (3600000)))</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="timing_8h.html#ae7fae434c4e9debedecf5f6977b84810">   12</a></span><span class="preprocessor">#define days_to_ticks(days) (pdMS_TO_TICKS((days) * (86400000)))</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="timing_8h.html#a3c012d71e8f72e2fc97d7c4ab9dd640b">   13</a></span><span class="preprocessor">#define MS_IN_SEC 1000</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="timing_8h.html#a1e463c21bb9edd45edefd0f724219b0f">   14</a></span><span class="preprocessor">#define SECS_IN_MIN 60</span></div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>uint8_t <a class="code hl_function" href="timing_8h.html#a80b59cf126922e1644b361dace949e69">timing_init</a>();</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>uint8_t <a class="code hl_function" href="timing_8h.html#af5b3fe24b6c1883be4c383a9758cad8c">timing_sync</a>();</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>time_t <a class="code hl_function" href="timing_8h.html#a954751cabff73dca7a92975c5ec01b72">timing_now_epoch</a>();</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">struct </span>tm <a class="code hl_function" href="timing_8h.html#a2e70520e8cce4564631041902a79f92e">timing_now_tm</a>();</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keywordtype">void</span> <a class="code hl_function" href="timing_8h.html#a083714469f1edbd28932ef6cf0708c17">timing_test</a>();</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="atiming_8h_html_a083714469f1edbd28932ef6cf0708c17"><div class="ttname"><a href="timing_8h.html#a083714469f1edbd28932ef6cf0708c17">timing_test</a></div><div class="ttdeci">void timing_test()</div><div class="ttdoc">Testing timing functionality, needs to be called after timing_init().</div><div class="ttdef"><b>Definition</b> timing.c:114</div></div>
 <div class="ttc" id="atiming_8h_html_a2e70520e8cce4564631041902a79f92e"><div class="ttname"><a href="timing_8h.html#a2e70520e8cce4564631041902a79f92e">timing_now_tm</a></div><div class="ttdeci">struct tm timing_now_tm()</div><div class="ttdoc">Returns current tm timestamp from AON Timer.</div><div class="ttdef"><b>Definition</b> timing.c:97</div></div>
 <div class="ttc" id="atiming_8h_html_a80b59cf126922e1644b361dace949e69"><div class="ttname"><a href="timing_8h.html#a80b59cf126922e1644b361dace949e69">timing_init</a></div><div class="ttdeci">uint8_t timing_init()</div><div class="ttdoc">Initializes the AON Timer from the RTC, can only be called on boot before schedular is started.</div><div class="ttdef"><b>Definition</b> timing.c:30</div></div>

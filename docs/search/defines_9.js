@@ -21,8 +21,11 @@ var searchData=
   ['mcp2515_5frts_5ftxb2_18',['MCP2515_RTS_TXB2',['../mcp2515_8c.html#aa25a4580dea0bad63b9cb0f91728758c',1,'mcp2515.c']]],
   ['mcp2515_5frx_5fstatus_19',['MCP2515_RX_STATUS',['../mcp2515_8c.html#a0b51fd00efbc6fff28278067665a520f',1,'mcp2515.c']]],
   ['mcp2515_5fwrite_20',['MCP2515_WRITE',['../mcp2515_8c.html#adb0717e20672f5ed1c003c0c4f9af923',1,'mcp2515.c']]],
-  ['mkfs_5fworking_5fbuffer_5flen_21',['MKFS_WORKING_BUFFER_LEN',['../filesystem_8c.html#a2e9075f71e07c62fe7db233c0fe1ce9a',1,'filesystem.c']]],
-  ['mode_5floopback_22',['MODE_LOOPBACK',['../mcp2515_8c.html#af45bc9b0ed8edccc1c6c237d83d8ec8d',1,'mcp2515.c']]],
-  ['mode_5fmask_23',['MODE_MASK',['../mcp2515_8c.html#aba2b187200eec47c5fc32655e296783d',1,'mcp2515.c']]],
-  ['mode_5fnormal_24',['MODE_NORMAL',['../mcp2515_8c.html#a199e55c829920c767a3f1f42a6a7c1d8',1,'mcp2515.c']]]
+  ['minutes_5fto_5fticks_21',['minutes_to_ticks',['../timing_8h.html#a706620e3437eca85ecdf8dcf1c4c6deb',1,'timing.h']]],
+  ['mkfs_5fworking_5fbuffer_5flen_22',['MKFS_WORKING_BUFFER_LEN',['../filesystem_8c.html#a2e9075f71e07c62fe7db233c0fe1ce9a',1,'filesystem.c']]],
+  ['mode_5floopback_23',['MODE_LOOPBACK',['../mcp2515_8c.html#af45bc9b0ed8edccc1c6c237d83d8ec8d',1,'mcp2515.c']]],
+  ['mode_5fmask_24',['MODE_MASK',['../mcp2515_8c.html#aba2b187200eec47c5fc32655e296783d',1,'mcp2515.c']]],
+  ['mode_5fnormal_25',['MODE_NORMAL',['../mcp2515_8c.html#a199e55c829920c767a3f1f42a6a7c1d8',1,'mcp2515.c']]],
+  ['ms_5fin_5fsec_26',['MS_IN_SEC',['../timing_8h.html#a3c012d71e8f72e2fc97d7c4ab9dd640b',1,'timing.h']]],
+  ['ms_5fto_5fticks_27',['ms_to_ticks',['../timing_8h.html#a16dafdcc782732d09f112f229f94ecbc',1,'timing.h']]]
 ];

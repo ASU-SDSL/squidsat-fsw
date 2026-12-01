@@ -123,10 +123,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('temp__job_8c.h
 <code>#include &quot;<a class="el" href="temp__job_8h_source.html">temp_job.h</a>&quot;</code><br />
 <code>#include &quot;FreeRTOS.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="log_8h_source.html">log.h</a>&quot;</code><br />
-<code>#include &quot;task.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="timing_8h_source.html">timing.h</a>&quot;</code><br />
 <code>#include &quot;hardware/adc.h&quot;</code><br />
 <code>#include &quot;hardware/watchdog.h&quot;</code><br />
-<code>#include &quot;<a class="el" href="HardwareConfig_8h_source.html">HardwareConfig.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for temp_job.c:</div>
 <div class="dyncontent">
@@ -135,7 +134,7 @@ Include dependency graph for temp_job.c:</div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:a14ae26b652551b4ccf7e218a11355414" id="r_a14ae26b652551b4ccf7e218a11355414"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a14ae26b652551b4ccf7e218a11355414">INTERVAL_MS</a>&#160;&#160;&#160;1000</td></tr>
+<tr class="memitem:a124b3d929a9eca434dfe157edb4a7121" id="r_a124b3d929a9eca434dfe157edb4a7121"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a124b3d929a9eca434dfe157edb4a7121">TEMP_SENSOR_ADC_INPUT</a>&#160;&#160;&#160;4</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -144,27 +143,25 @@ Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:ae62e8bc2d5310350ffa82fdb4f472aa2" id="r_ae62e8bc2d5310350ffa82fdb4f472aa2"><td class="memItemLeft">uint16_t&#160;</td><td class="memItemRight"><a class="el" href="#ae62e8bc2d5310350ffa82fdb4f472aa2">raw_value</a> = 0</td></tr>
-<tr class="memitem:add55cbc294cc9722dac35b63fcf6beaa" id="r_add55cbc294cc9722dac35b63fcf6beaa"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#add55cbc294cc9722dac35b63fcf6beaa">volts</a> = 0</td></tr>
-<tr class="memitem:a24d61a35b72d7299eb6b5f48e71a571b" id="r_a24d61a35b72d7299eb6b5f48e71a571b"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a24d61a35b72d7299eb6b5f48e71a571b">temp</a> = 0</td></tr>
 <tr class="memitem:a3f7540e9bb5a8b169ad20568068a8fd6" id="r_a3f7540e9bb5a8b169ad20568068a8fd6"><td class="memItemLeft"><a class="el" href="structjobs__t.html">jobs_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3f7540e9bb5a8b169ad20568068a8fd6">read_temp_recurring</a></td></tr>
 </table>
-<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
-<a id="a14ae26b652551b4ccf7e218a11355414" name="a14ae26b652551b4ccf7e218a11355414"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a14ae26b652551b4ccf7e218a11355414">&#9670;&#160;</a></span>INTERVAL_MS</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><dl class="section author"><dt>Authors</dt><dd>: Brett Schwartz @breif: Onboard Temperature Job for Steve Scheduler </dd></dl>
+<dl class="section version"><dt>Version</dt><dd>: 1.0 </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>: 2026-10-13</dd></dl>
+<p>Gathers onboard temperature in celsius from ADC input sensor once per second, and triggers shutdown once temperature reaches critical levels. </p>
+</div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="a124b3d929a9eca434dfe157edb4a7121" name="a124b3d929a9eca434dfe157edb4a7121"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a124b3d929a9eca434dfe157edb4a7121">&#9670;&#160;</a></span>TEMP_SENSOR_ADC_INPUT</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define INTERVAL_MS&#160;&#160;&#160;1000</td>
+          <td class="memname">#define TEMP_SENSOR_ADC_INPUT&#160;&#160;&#160;4</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="section author"><dt>Authors</dt><dd>: Brett Schwartz @breif: Onboard Temperature Job for Steve Scheduler </dd></dl>
-<dl class="section version"><dt>Version</dt><dd>: 1.0 </dd></dl>
-<dl class="section date"><dt>Date</dt><dd>: 2026-10-13</dd></dl>
-<p>Gathers onboard temperature in celsius from ADC input sensor once per second, and triggers shutdown once temperature reaches critical levels. </p>
 
 </div>
 </div>
@@ -214,20 +211,6 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
-<a id="ae62e8bc2d5310350ffa82fdb4f472aa2" name="ae62e8bc2d5310350ffa82fdb4f472aa2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae62e8bc2d5310350ffa82fdb4f472aa2">&#9670;&#160;</a></span>raw_value</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">uint16_t raw_value = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="a3f7540e9bb5a8b169ad20568068a8fd6" name="a3f7540e9bb5a8b169ad20568068a8fd6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3f7540e9bb5a8b169ad20568068a8fd6">&#9670;&#160;</a></span>read_temp_recurring</h2>
 
@@ -241,43 +224,15 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">                           = {</div>
 <div class="line">    .func = <a class="code hl_function" href="#a100b6684b18b46564502bbb2d44c1961">read_temp_job_recurring</a>,</div>
-<div class="line">    .recurr_time = pdMS_TO_TICKS(<a class="code hl_define" href="#a14ae26b652551b4ccf7e218a11355414">INTERVAL_MS</a>),</div>
+<div class="line">    .recurr_time = <a class="code hl_define" href="timing_8h.html#aad0559884f93436af9ebb78eec0aacb6">seconds_to_ticks</a>(1),</div>
 <div class="line">    .execute_time = 0,</div>
 <div class="line">    .name = <span class="stringliteral">&quot;Temp per sec&quot;</span>,</div>
 <div class="line">    .args = NULL,</div>
 <div class="line">}</div>
-<div class="ttc" id="atemp__job_8c_html_a100b6684b18b46564502bbb2d44c1961"><div class="ttname"><a href="#a100b6684b18b46564502bbb2d44c1961">read_temp_job_recurring</a></div><div class="ttdeci">void read_temp_job_recurring(void *args)</div><div class="ttdef"><b>Definition</b> temp_job.c:54</div></div>
-<div class="ttc" id="atemp__job_8c_html_a14ae26b652551b4ccf7e218a11355414"><div class="ttname"><a href="#a14ae26b652551b4ccf7e218a11355414">INTERVAL_MS</a></div><div class="ttdeci">#define INTERVAL_MS</div><div class="ttdef"><b>Definition</b> temp_job.c:21</div></div>
+<div class="ttc" id="atemp__job_8c_html_a100b6684b18b46564502bbb2d44c1961"><div class="ttname"><a href="#a100b6684b18b46564502bbb2d44c1961">read_temp_job_recurring</a></div><div class="ttdeci">void read_temp_job_recurring(void *args)</div><div class="ttdef"><b>Definition</b> temp_job.c:51</div></div>
+<div class="ttc" id="atiming_8h_html_aad0559884f93436af9ebb78eec0aacb6"><div class="ttname"><a href="timing_8h.html#aad0559884f93436af9ebb78eec0aacb6">seconds_to_ticks</a></div><div class="ttdeci">#define seconds_to_ticks(seconds)</div><div class="ttdef"><b>Definition</b> timing.h:9</div></div>
 </div><!-- fragment --><p>@breif: STEVE Scheduler Implementation.</p>
 <p>This is the job decleration that STEVE will use, it sets the function as a pointer to the above 'read_temp_job_recurring' function. Sets the recurr time of 1000ms (1s) to ticks so freeRTOS can use it. Sets execute time to 0 so it starts ASAP, names it and ignores any inputted args. </p>
-
-</div>
-</div>
-<a id="a24d61a35b72d7299eb6b5f48e71a571b" name="a24d61a35b72d7299eb6b5f48e71a571b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a24d61a35b72d7299eb6b5f48e71a571b">&#9670;&#160;</a></span>temp</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float temp = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="add55cbc294cc9722dac35b63fcf6beaa" name="add55cbc294cc9722dac35b63fcf6beaa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#add55cbc294cc9722dac35b63fcf6beaa">&#9670;&#160;</a></span>volts</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float volts = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
 
 </div>
 </div>

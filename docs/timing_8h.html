@@ -129,11 +129,21 @@ Include dependency graph for timing.h:</div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="timing_8h__dep__incl.svg" width="299" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="timing_8h__dep__incl.svg" width="418" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="timing_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Macros</h2></td></tr>
+<tr class="memitem:a16dafdcc782732d09f112f229f94ecbc" id="r_a16dafdcc782732d09f112f229f94ecbc"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a16dafdcc782732d09f112f229f94ecbc">ms_to_ticks</a>(ms)</td></tr>
+<tr class="memitem:aad0559884f93436af9ebb78eec0aacb6" id="r_aad0559884f93436af9ebb78eec0aacb6"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aad0559884f93436af9ebb78eec0aacb6">seconds_to_ticks</a>(seconds)</td></tr>
+<tr class="memitem:a706620e3437eca85ecdf8dcf1c4c6deb" id="r_a706620e3437eca85ecdf8dcf1c4c6deb"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a706620e3437eca85ecdf8dcf1c4c6deb">minutes_to_ticks</a>(minutes)</td></tr>
+<tr class="memitem:a6d2b417d70d358eba5f8125e9852a419" id="r_a6d2b417d70d358eba5f8125e9852a419"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a6d2b417d70d358eba5f8125e9852a419">hours_to_ticks</a>(hours)</td></tr>
+<tr class="memitem:ae7fae434c4e9debedecf5f6977b84810" id="r_ae7fae434c4e9debedecf5f6977b84810"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ae7fae434c4e9debedecf5f6977b84810">days_to_ticks</a>(days)</td></tr>
+<tr class="memitem:a3c012d71e8f72e2fc97d7c4ab9dd640b" id="r_a3c012d71e8f72e2fc97d7c4ab9dd640b"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a3c012d71e8f72e2fc97d7c4ab9dd640b">MS_IN_SEC</a>&#160;&#160;&#160;1000</td></tr>
+<tr class="memitem:a1e463c21bb9edd45edefd0f724219b0f" id="r_a1e463c21bb9edd45edefd0f724219b0f"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a1e463c21bb9edd45edefd0f724219b0f">SECS_IN_MIN</a>&#160;&#160;&#160;60</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a80b59cf126922e1644b361dace949e69" id="r_a80b59cf126922e1644b361dace949e69"><td class="memItemLeft">uint8_t&#160;</td><td class="memItemRight"><a class="el" href="#a80b59cf126922e1644b361dace949e69">timing_init</a> ()</td></tr>
@@ -147,6 +157,125 @@ Functions</h2></td></tr>
 <tr class="memitem:a083714469f1edbd28932ef6cf0708c17" id="r_a083714469f1edbd28932ef6cf0708c17"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a083714469f1edbd28932ef6cf0708c17">timing_test</a> ()</td></tr>
 <tr class="memdesc:a083714469f1edbd28932ef6cf0708c17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Testing timing functionality, needs to be called after <a class="el" href="timing_8c.html#a80b59cf126922e1644b361dace949e69" title="Initializes the AON Timer from the RTC, can only be called on boot before schedular is started.">timing_init()</a>.  <br /></td></tr>
 </table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="ae7fae434c4e9debedecf5f6977b84810" name="ae7fae434c4e9debedecf5f6977b84810"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7fae434c4e9debedecf5f6977b84810">&#9670;&#160;</a></span>days_to_ticks</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define days_to_ticks</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>days</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">(pdMS_TO_TICKS((days) * (86400000)))</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a6d2b417d70d358eba5f8125e9852a419" name="a6d2b417d70d358eba5f8125e9852a419"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d2b417d70d358eba5f8125e9852a419">&#9670;&#160;</a></span>hours_to_ticks</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define hours_to_ticks</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>hours</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">(pdMS_TO_TICKS((hours) * (3600000)))</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a706620e3437eca85ecdf8dcf1c4c6deb" name="a706620e3437eca85ecdf8dcf1c4c6deb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a706620e3437eca85ecdf8dcf1c4c6deb">&#9670;&#160;</a></span>minutes_to_ticks</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define minutes_to_ticks</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>minutes</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">(pdMS_TO_TICKS((minutes) * (60000)))</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a3c012d71e8f72e2fc97d7c4ab9dd640b" name="a3c012d71e8f72e2fc97d7c4ab9dd640b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c012d71e8f72e2fc97d7c4ab9dd640b">&#9670;&#160;</a></span>MS_IN_SEC</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MS_IN_SEC&#160;&#160;&#160;1000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a16dafdcc782732d09f112f229f94ecbc" name="a16dafdcc782732d09f112f229f94ecbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16dafdcc782732d09f112f229f94ecbc">&#9670;&#160;</a></span>ms_to_ticks</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ms_to_ticks</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>ms</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">(pdMS_TO_TICKS((ms)))</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="aad0559884f93436af9ebb78eec0aacb6" name="aad0559884f93436af9ebb78eec0aacb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad0559884f93436af9ebb78eec0aacb6">&#9670;&#160;</a></span>seconds_to_ticks</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define seconds_to_ticks</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>seconds</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">(pdMS_TO_TICKS((seconds) * (1000)))</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a1e463c21bb9edd45edefd0f724219b0f" name="a1e463c21bb9edd45edefd0f724219b0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e463c21bb9edd45edefd0f724219b0f">&#9670;&#160;</a></span>SECS_IN_MIN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SECS_IN_MIN&#160;&#160;&#160;60</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a80b59cf126922e1644b361dace949e69" name="a80b59cf126922e1644b361dace949e69"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a80b59cf126922e1644b361dace949e69">&#9670;&#160;</a></span>timing_init()</h2>
